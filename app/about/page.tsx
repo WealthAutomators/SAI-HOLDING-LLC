@@ -32,7 +32,7 @@ export default function AboutPage() {
               we curate products that deliver real value.
             </p>
             <p className="mt-4">
-              Based in Virginia Beach, Virginia, we work with reliable suppliers to offer fair
+              We work with reliable suppliers to offer fair
               prices without compromising on quality. Every product in our catalog is selected with
               care, and our team is dedicated to making your shopping experience smooth from browsing
               to checkout.
