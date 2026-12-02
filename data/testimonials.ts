@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Marcus Whitfield",
     rating: 5,
     text: "Really happy with the Portable Bluetooth Speaker. IPX7 waterproof was the reason I chose it, and it lives up to it. 12-hour battery is a nice bonus.",
-    location: "Virginia Beach, VA",
+    location: "Austin, TX",
   },
   {
     id: "2",
